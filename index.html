@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LabbExeAssist — Executive Knowledge Base</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">LE</div>
+      <div class="brand-text">
+        <h1>LabbExeAssist</h1>
+        <p>Shared Executive Knowledge Base</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input id="globalSearch" type="search" placeholder="Search products, pricing, vendors, clients, tech…" autocomplete="off" />
+      </div>
+      <div class="execs" id="execBadges"></div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <ul id="navList">
+        <li data-section="dashboard" class="active"><span class="nav-icon">▦</span> Dashboard</li>
+        <li data-section="products"><span class="nav-icon">◆</span> Products</li>
+        <li data-section="pricing"><span class="nav-icon">$</span> Pricing</li>
+        <li data-section="vendors"><span class="nav-icon">⛂</span> Vendors</li>
+        <li data-section="clients"><span class="nav-icon">★</span> Clients</li>
+        <li data-section="tech"><span class="nav-icon">⚙</span> Tech</li>
+      </ul>
+      <div class="sidebar-footer">
+        <p class="muted">Last updated</p>
+        <p id="lastUpdated" class="muted small"></p>
+      </div>
+    </nav>
+
+    <main class="content" id="content">
+      <!-- Rendered by app.js -->
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
